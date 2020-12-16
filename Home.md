@@ -1,9 +1,9 @@
-# Welcome to Pidgin.wiki
+
+<div align="center">
+<h1>Welcome to Pidgin.wiki</h1>
+</div
 
 <img src="https://dev-to-uploads.s3.amazonaws.com/i/jpqmo63z6fwoefbicszo.jpg" width="1200px" height = "700px">
-
-
-
 
 
 # Introduction
